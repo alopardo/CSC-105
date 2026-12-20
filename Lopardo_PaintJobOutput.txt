@@ -1,0 +1,14 @@
+Input wall space in square feet: 550.0
+Input paint price per gallon: 26.75
+Input feet per gallon: 112.0
+Input labor hours per gallon: 8.0
+Labor charge per hour: 35.0
+State of the job: MA
+Customer Last Name: Lopardo
+Gallons of paint: 5
+Hours of labor: 40.0
+Paint charges: $133.75
+Labor charges: $1,400.00
+Tax: $95.86
+Grand total: $1,629.61
+File: Lopardo_PaintJobOutput.txt was created.

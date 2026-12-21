@@ -2,10 +2,10 @@ Anthony Lopardo's Python Mini Banking System
 Transaction History: 
 
 +-------------------------------------------+
-|   Deposited:     $         500.00         |
-|   Withdrew:      $          50.00         |
-|   Interest:      $           1.69         |
+|   Deposited:     $         600.00         |
+|   Withdrew:      $           0.00         |
+|   Interest:      $           0.00         |
 +-------------------------------------------+
 
-Number of transactions: 5
-Ending Balance: 451.69
+Number of transactions: 1
+Ending Balance: 600.00
